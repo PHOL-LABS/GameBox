@@ -1,0 +1,100 @@
+(footprint "6000-XXXX-RC"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(descr "Radial Lead RF Chokes\n\nSource: www.bourns.com .. 6000_series.pdf")
+	(property "Reference" "REF**"
+		(at -4.5056 -4.6326 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "b301d465-8f95-4b4e-8935-1486db524aaa")
+		(effects
+			(font
+				(size 1.1684 1.1684)
+				(thickness 0.1016)
+			)
+			(justify left bottom)
+		)
+	)
+	(property "Value" "6000-XXXX-RC"
+		(at -4.5056 6.4106 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "e1156843-4b95-45e1-a600-d6c60ffbb816")
+		(effects
+			(font
+				(size 1.1684 1.1684)
+				(thickness 0.1016)
+			)
+			(justify left bottom)
+		)
+	)
+	(property "Footprint" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "76004a82-aaa5-4a41-9e9f-c7ab78678197")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ad522364-b242-4d50-b8d7-2f96ec2a68b5")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e512fdd9-3932-4471-ab6b-2f819d56fba1")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(fp_circle
+		(center 0 0)
+		(end 4.4 0)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(fill none)
+		(layer "F.SilkS")
+		(uuid "69860105-327a-4ce6-9d2d-fa604966c2fd")
+	)
+	(pad "1" thru_hole circle
+		(at -2.5 0)
+		(size 1.4224 1.4224)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.0508)
+		(thermal_bridge_angle 0)
+		(uuid "793be72d-b3c1-4779-9bf5-4383a28db90f")
+	)
+	(pad "2" thru_hole circle
+		(at 2.5 0)
+		(size 1.4224 1.4224)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.0508)
+		(thermal_bridge_angle 0)
+		(uuid "eb6aca09-d82b-4517-8ea8-c9f16d25e87c")
+	)
+)

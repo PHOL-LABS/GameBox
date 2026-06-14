@@ -1,0 +1,126 @@
+(footprint "POWER"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "881c75e0-b1d5-4754-9533-7eae80ce26e6")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "4b40721f-f650-41a4-95f1-809f6880df57")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Footprint" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9118430c-5808-4fd0-8b79-201a41eb3ce5")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "12328950-5c8b-43ca-a92b-2c4535c063a5")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c93a9214-0c4a-4a99-811a-9fdb611af75b")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(fp_line
+		(start -0.86 0)
+		(end 0.2 0)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ccf1a2bf-0225-460b-a023-d6b2a34132ba")
+	)
+	(fp_line
+		(start 2.42 0)
+		(end 0.845 0)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "3a2766ef-8486-4dc3-9d1f-116db7b2a45b")
+	)
+	(fp_line
+		(start 2.755 0)
+		(end 3.425 0)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "85f994f4-9b9e-44f8-9156-f1b86741af97")
+	)
+	(fp_line
+		(start 3.09 -0.335)
+		(end 3.09 0.335)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8b87a6bd-b071-4df7-a2a1-b6be0e4ac01e")
+	)
+	(fp_arc
+		(start 1.65 0.23)
+		(mid 0.232676 0)
+		(end 1.65 -0.23)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "172f0dc6-2916-4125-9d2d-5a96faa92277")
+	)
+	(fp_circle
+		(center 0.945 0)
+		(end 1.045 0)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill none)
+		(layer "F.SilkS")
+		(uuid "81cde760-6c9a-4fab-8e84-da24d7004952")
+	)
+)
