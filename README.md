@@ -73,12 +73,12 @@ This project is licensed under the CERN Open Hardware Licence (CERN-OHL) or MIT 
 
 Parent project: [Uzebox Project](https://uzebox.org/)
 
-Purchase an experimental GameBox: [https://phol-labs.com/product/phl-gamebox-experimental/](GameBox experimental page)
+Purchase an experimental GameBox here: [GameBox experimental shop](https://phol-labs.com/product/phl-gamebox-experimental/)
 
-pico-rgb2hdmi, Raspberry Pico as an RGB to HDMI converter: [https://github.com/PHOL-LABS/pico-rgb2hdmi-gamebox](Experimental HDMI firmware source code)
+pico-rgb2hdmi, Raspberry Pico as RGB to HDMI converter: [Experimental GameBox HDMI firmware source code](https://github.com/PHOL-LABS/pico-rgb2hdmi-gamebox)
 
-Uzebox Omega, an easy to build Uzebox clone that outputs RGB SCART:[https://github.com/danboid/uzebox-omega](Uzebox Omega)
+Uzebox Omega, an easy to build Uzebox clone that outputs RGB SCART video: [Uzebox Omega](https://github.com/danboid/uzebox-omega)
 
-## AI Usage
+## AI usage
 
 README.md is partly generated using Gemini by Google AI LLMX
