@@ -17,7 +17,7 @@ The PHL GameBox upgrades the traditional ATmega644-based UzeBox architecture wit
 * **Video & Audio Outputs:**
   * **RGB to SCART Socket:** Pinout compatible with classic Sega Megadrive (Genesis) AV cables.
   * **Composite Video & Audio:** Native output mapped to standard RCA sockets.
-  * **Experimental HDMI:** Dedicated hardware layout featuring functional wired HDMI video output.
+  * **Experimental HDMI:** Dedicated hardware layout featuring wired HDMI video output. Video output only, audio is via audio jack or SCART cable only.
 
 ---
 
@@ -71,12 +71,14 @@ This project is licensed under the CERN Open Hardware Licence (CERN-OHL) or MIT 
 
 ## 🌐 Community & Links
 
-Original Parent Project: Uzebox Hub
+Parent project: [Uzebox Project](https://uzebox.org/)
 
-Purchase the Experimental Batch: [Link to Marketplace/Shop]
+Purchase an experimental GameBox here: [GameBox experimental shop](https://phol-labs.com/product/phl-gamebox-experimental/)
 
-Firmware & Software Repository: [Link to Software Repo, if applicable]
+pico-rgb2hdmi, Raspberry Pico as RGB to HDMI converter: [Experimental GameBox HDMI firmware source code](https://github.com/PHOL-LABS/pico-rgb2hdmi-gamebox)
 
-## AI Usage
+Uzebox Omega, an easy to build Uzebox clone that outputs RGB SCART video: [Uzebox Omega](https://github.com/danboid/uzebox-omega)
+
+## AI usage
 
 README.md is partly generated using Gemini by Google AI LLMX
